@@ -1,0 +1,20 @@
+node_modules/
+.env
+
+# Playwright default output
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# User specific QA Artifacts (Don't push test execution results!)
+qa-artifacts*/
+qa-artifacts-2026/
+
+# Hide specific test scripts generated on local machines to prevent leaking proprietary workflows
+tests/*.spec.ts
+tests/*.ts
+
+# Log files
+*.log
+npm-debug.log*
